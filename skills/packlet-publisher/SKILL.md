@@ -14,6 +14,8 @@ Use the latest official CLI through `npx`; do not install or copy a second publi
    npx --yes --package @packlet-ai/cli@latest packlet schema
    ```
 
+   Write all user-facing proposal copy in the language of the user's current conversation, or in the language the user requests. Apply this rule to the Pouch title and description, input labels and descriptions, placeholders, and choice labels. Keep code identifiers, environment variable names, paths, URLs, and proper nouns in their source form when translation would change their meaning. The source Skill's language does not set the proposal language.
+
 3. Create or update the review draft. Use `personal` or a Workspace ID for `--workspace`. Generate a new UUID for `--request-id`; reuse it only when retrying the exact same request.
 
    ```bash
