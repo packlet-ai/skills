@@ -1,0 +1,4 @@
+interface:
+  display_name: "Packlet Publisher"
+  short_description: "Create or update a Jinnang draft from local Agent Skills"
+  default_prompt: "Publish the selected local Agent Skills to a Jinnang review draft."
